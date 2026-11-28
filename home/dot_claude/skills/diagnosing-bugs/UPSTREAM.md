@@ -2,8 +2,8 @@
 
 Vendored from [mattpocock/skills](https://github.com/mattpocock/skills) — `skills/engineering/diagnosing-bugs`.
 
-- Pinned commit: `5863806dd4e15c63174bee4e7515a4256792ecfa`
-- Retrieved: 2026-11-15
+- Pinned commit: `bbadaa631c37af594e5a05c9cefacd9956136b18`
+- Retrieved: 2026-11-28
 - Refreshed by: `scripts/update-vendored-skills.sh` (bumped by Renovate)
 
 ## License

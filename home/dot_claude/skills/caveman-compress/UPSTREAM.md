@@ -2,8 +2,8 @@
 
 Vendored from [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — `skills/caveman-compress`.
 
-- Pinned commit: `b4ee71d557d96e3cbc14f88fa6e953a1362865f5`
-- Retrieved: 2026-11-15
+- Pinned commit: `e74a11ccdb38b98d15c9f9545787c907dd15f0ab`
+- Retrieved: 2026-11-28
 - Refreshed by: `scripts/update-vendored-skills.sh` (bumped by Renovate)
 
 ## License

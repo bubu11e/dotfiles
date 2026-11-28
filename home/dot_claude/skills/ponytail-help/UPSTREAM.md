@@ -2,8 +2,8 @@
 
 Vendored from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — `skills/ponytail-help`.
 
-- Pinned commit: `96608e078b2d5ea607c5c3b8b5a54d1c1fba6846`
-- Retrieved: 2026-11-15
+- Pinned commit: `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10`
+- Retrieved: 2026-11-28
 - Refreshed by: `scripts/update-vendored-skills.sh` (bumped by Renovate)
 
 ## License

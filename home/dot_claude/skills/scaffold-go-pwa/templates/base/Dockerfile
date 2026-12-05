@@ -36,7 +36,7 @@ RUN CGO_ENABLED=0 go build -trimpath \
 
 # ---
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # ca-certificates: outbound HTTPS. tzdata + TZ: correct local wall-clock time.
 # hadolint ignore=DL3018

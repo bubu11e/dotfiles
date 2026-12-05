@@ -26,7 +26,7 @@ MATTPOCOCK_SKILLS_REF="72188b29f453b07d5759c56e303e1542cb1cea92"
 CLOUDFLARE_SECURITY_AUDIT_REF="c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
 
 # renovate: datasource=git-refs depName=JuliusBrussee/caveman packageName=https://github.com/JuliusBrussee/caveman branch=main
-CAVEMAN_REF="e74a11ccdb38b98d15c9f9545787c907dd15f0ab"
+CAVEMAN_REF="41d4d9afb04a62a4ced3285326998b44895493b1"
 
 # renovate: datasource=git-refs depName=AminBlg/SimpleEnglish packageName=https://github.com/AminBlg/SimpleEnglish branch=main
 SIMPLE_ENGLISH_REF="300432a9e4c473229a7049ab61b8ca2522d9214c"

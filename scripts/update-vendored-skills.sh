@@ -20,7 +20,7 @@
 set -euo pipefail
 
 # renovate: datasource=git-refs depName=mattpocock/skills packageName=https://github.com/mattpocock/skills branch=main
-MATTPOCOCK_SKILLS_REF="bbadaa631c37af594e5a05c9cefacd9956136b18"
+MATTPOCOCK_SKILLS_REF="72188b29f453b07d5759c56e303e1542cb1cea92"
 
 # renovate: datasource=git-refs depName=cloudflare/security-audit-skill packageName=https://github.com/cloudflare/security-audit-skill branch=main
 CLOUDFLARE_SECURITY_AUDIT_REF="c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"

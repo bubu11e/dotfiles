@@ -2,7 +2,7 @@
 
 Vendored from [mattpocock/skills](https://github.com/mattpocock/skills) — `skills/misc/setup-pre-commit`.
 
-- Pinned commit: `72188b29f453b07d5759c56e303e1542cb1cea92`
+- Pinned commit: `4536c43243015826ff5a107fa6379f3f2419ae6c`
 - Retrieved: 2026-12-05
 - Refreshed by: `scripts/update-vendored-skills.sh` (bumped by Renovate)
 

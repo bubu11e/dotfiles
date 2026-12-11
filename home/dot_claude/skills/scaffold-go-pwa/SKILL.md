@@ -181,7 +181,7 @@ go build ./...
 go vet ./...
 gofmt -l .            # expect no output
 go test ./... -cover
-pre-commit install && pre-commit run --all-files
+prek install && prek run --all-files
 ```
 
 All of it must pass before you report done. `npm install` (not `ci`) on the

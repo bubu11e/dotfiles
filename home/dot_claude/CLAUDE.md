@@ -36,8 +36,10 @@
 - Usual tooling: prek for hooks, golangci-lint, shellcheck, yamllint, hadolint, gitleaks; Woodpecker
   for CI; Renovate for dependency updates.
 - Local tools: `sed` is GNU (`sed -i`, no `''`); `touch`, `date`, `stat` and `xargs` are BSD;
-  `grep` and `find` are aliases to ugrep and bfs. shellcheck is only installed inside prek.
-- Speak and write English — chat, code, comments, commits, docs. Use French only when the
+  `grep` and `find` are aliases to ugrep and bfs. shellcheck and yamllint are only installed inside prek.
+- Shell gotchas: commands run in zsh, where a glob without a match aborts the command, so quote
+  `--include='*.go'` and URLs with `?`. `python3` may be the system 3.9, without PyYAML.
+- Chat in the language I write in. Code, comments, commits and docs are in English, unless the
   repository's own content is mostly French.
 
 ## Operational Workflow
@@ -51,7 +53,8 @@
 - Decisions: record a non-obvious one as a numbered ADR in `docs/adr/`, with the measurement or the
   concrete failure behind it. Nothing else needs an ADR.
 - Diffs: touch only the lines the change requires. No drive-by reformatting.
-- Maintenance: When using a TODO file, always update and commit it alongside the relevant code changes.
+- Maintenance: When using a TODO file, always update it alongside the relevant code changes, and
+  commit it unless it is gitignored.
 
 ## Comments
 - Default: no comment. Rely on naming and structure; if a comment restates the code, delete it and improve the code instead.

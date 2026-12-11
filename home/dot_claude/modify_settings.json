@@ -1,3 +1,11 @@
+#!/bin/sh
+# Claude Code writes its own keys here (autoMode, /config choices), so a plain
+# file would delete them on every apply. Only the keys below are managed; jq
+# keeps the order of the live file. See ADR-0008.
+set -eu
+
+managed=$(
+  cat <<'JSON'
 {
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true
@@ -24,5 +32,15 @@
         ]
       }
     ]
-  }
+  },
+  "cleanupPeriodDays": 90
 }
+JSON
+)
+
+current=$(cat)
+if [ -z "$current" ]; then
+  printf '%s\n' "$managed"
+else
+  printf '%s\n' "$current" | jq --argjson managed "$managed" '. * $managed'
+fi

@@ -20,6 +20,7 @@ page is describing several decisions.
 | [0005](0005-todo-is-machine-local.md) | `TODO.md` is machine-local and gitignored | Accepted |
 | [0006](0006-vendor-skills-by-pinned-sha.md) | Vendor upstream skills at pinned SHAs, by script | Partly superseded by ADR-0007 |
 | [0007](0007-vendor-whole-upstream-categories.md) | Vendor whole upstream categories, not hand-picked skills | Accepted |
+| [0008](0008-merge-claude-settings.md) | Merge managed keys into Claude Code's `settings.json` | Accepted |
 
 ## Superseding
 

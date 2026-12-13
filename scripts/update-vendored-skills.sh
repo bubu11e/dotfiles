@@ -23,7 +23,7 @@ set -euo pipefail
 MATTPOCOCK_SKILLS_REF="8497ce434abe59d36dc159ef47d46b4f84912c4f"
 
 # renovate: datasource=git-refs depName=cloudflare/security-audit-skill packageName=https://github.com/cloudflare/security-audit-skill branch=main
-CLOUDFLARE_SECURITY_AUDIT_REF="c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+CLOUDFLARE_SECURITY_AUDIT_REF="b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6"
 
 # renovate: datasource=git-refs depName=JuliusBrussee/caveman packageName=https://github.com/JuliusBrussee/caveman branch=main
 CAVEMAN_REF="c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"

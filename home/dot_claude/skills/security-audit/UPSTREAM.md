@@ -2,8 +2,8 @@
 
 Vendored from [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — `skills/security-audit`.
 
-- Pinned commit: `c1c8a8c1471069fb0e188eeaff69b8e8db6564a8`
-- Retrieved: 2026-11-15
+- Pinned commit: `b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6`
+- Retrieved: 2026-12-10
 - Refreshed by: `scripts/update-vendored-skills.sh` (bumped by Renovate)
 
 ## License

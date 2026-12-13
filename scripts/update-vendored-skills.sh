@@ -32,7 +32,7 @@ CAVEMAN_REF="c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4"
 SIMPLE_ENGLISH_REF="300432a9e4c473229a7049ab61b8ca2522d9214c"
 
 # renovate: datasource=git-refs depName=DietrichGebert/ponytail packageName=https://github.com/DietrichGebert/ponytail branch=main
-PONYTAIL_REF="ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+PONYTAIL_REF="542ac6b59d2a178360218b27d3a4cd438fcea19e"
 
 # Managed files live under home/ (see .chezmoiroot), so the skills tree is
 # home/dot_claude/skills, not dot_claude/skills at the repo root.

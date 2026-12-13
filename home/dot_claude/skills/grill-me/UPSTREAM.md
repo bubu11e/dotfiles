@@ -2,8 +2,8 @@
 
 Vendored from [mattpocock/skills](https://github.com/mattpocock/skills) — `skills/productivity/grill-me`.
 
-- Pinned commit: `4536c43243015826ff5a107fa6379f3f2419ae6c`
-- Retrieved: 2026-12-05
+- Pinned commit: `8497ce434abe59d36dc159ef47d46b4f84912c4f`
+- Retrieved: 2026-12-13
 - Refreshed by: `scripts/update-vendored-skills.sh` (bumped by Renovate)
 
 ## License

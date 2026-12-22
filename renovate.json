@@ -9,6 +9,14 @@
       "matchStrings": [
         "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+) packageName=(?<packageName>\\S+) branch=(?<currentValue>\\S+)\\s+[A-Z0-9_]+_REF=\"(?<currentDigest>[0-9a-f]+)\""
       ]
+    },
+    {
+      "customType": "regex",
+      "description": "Track each chezmoi external archive's pinned commit",
+      "managerFilePatterns": ["/^home/\\.chezmoiexternal\\.toml$/"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+) packageName=(?<packageName>\\S+) branch=(?<currentValue>\\S+)\\s+url = \"\\S+/archive/(?<currentDigest>[0-9a-f]{40})\\.tar\\.gz\""
+      ]
     }
   ],
   "postUpgradeTasks": {

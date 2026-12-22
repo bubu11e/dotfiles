@@ -1,0 +1,7 @@
+# Not vendored like the other skills: it runs code from its parent directory (ADR-0009).
+# Never set `exact`: dossiers/ and sessions/ are written inside this directory.
+[".local/share/komparator"]
+    type = "archive"
+    stripComponents = 1
+    # renovate: datasource=git-refs depName=ludovic.terrier/komparator packageName=https://git.ipv5.fr/ludovic.terrier/komparator branch=init
+    url = "https://git.ipv5.fr/ludovic.terrier/komparator/archive/0118f232901eb216b9170f39d256ab96ff94435c.tar.gz"

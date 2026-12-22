@@ -46,6 +46,7 @@ exists to prevent: `zsh -c ...`, git hooks and IDE subprocesses never read an rc
 | `~/.gnupg/gpg-agent.conf` | `private_dot_gnupg/private_gpg-agent.conf` |
 | `~/.claude/CLAUDE.md` | `dot_claude/CLAUDE.md` (global Claude Code instructions) |
 | `~/.claude/skills/` | `dot_claude/skills/` (vendored Claude Code skills) |
+| `~/Projects/sync-repositories.sh` | `Projects/executable_sync-repositories.sh` |
 
 The config references tools (starship, fzf, mise, zsh plugins, etc.) installed by
 `ansible-desktop`. Each shell snippet guards on the tool being present, so a missing
@@ -96,3 +97,20 @@ chezmoi diff            # preview pending changes
 chezmoi apply           # apply changes to $HOME
 chezmoi update          # pull the latest from the remote and apply
 ```
+
+## Repositories in `~/Projects`
+
+```bash
+~/Projects/sync-repositories.sh --dry-run
+~/Projects/sync-repositories.sh
+```
+
+The script clones what `~/Projects/repositories.json` lists and the laptop lacks, adds
+what the laptop has and the file lacks, deletes every branch other than the long-lived
+ones, and rebases those on their remote. A branch with commits on no remote is kept
+unless `--force` is given. Each run is appended to `~/Projects/sync-repositories.log`,
+where work that exists only on this laptop is marked `UNPUSHED`.
+
+The inventory names private repositories, so it is not tracked here. To share it
+between laptops, make it a symlink into a synced folder. To retire a repository, remove
+it from the inventory and from every laptop, otherwise the next run brings it back.

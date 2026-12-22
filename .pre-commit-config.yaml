@@ -39,7 +39,7 @@ repos:
         name: shellcheck (sh)
         alias: shellcheck-sh
         args: [--shell=sh]
-        files: ^(home/dot_shell\.(rc|aliases)|home/dot_claude/modify_settings\.json|install\.sh)$
+        files: ^(home/dot_shell\.(rc|aliases)|home/dot_claude/modify_settings\.json|home/Projects/executable_sync-repositories\.sh|install\.sh)$
       - id: shellcheck
         name: shellcheck (bash)
         alias: shellcheck-bash

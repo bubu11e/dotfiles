@@ -20,12 +20,18 @@
 {{- $dockerSocket := promptStringOnce . "docker.socketPath" "Docker socket path for DOCKER_HOST (leave blank to skip)" "" -}}
 {{- $forgejoHost := promptStringOnce . "forgejo.host" "Forgejo host for fj, no scheme (leave blank to skip)" "" -}}
 {{- $forgejoClientId := promptStringOnce . "forgejo.oauthClientId" "Forgejo OAuth2 client id for fj (leave blank to skip)" "" -}}
-{{- $woodpeckerServer := promptStringOnce . "woodpecker.server" "Woodpecker server URL for WOODPECKER_SERVER (leave blank to skip)" "" }}
+{{- $woodpeckerServer := promptStringOnce . "woodpecker.server" "Woodpecker server URL for WOODPECKER_SERVER (leave blank to skip)" "" -}}
+{{- $tempDir := promptStringOnce . "temp.dir" "Temporary directory for chezmoi (leave blank for the system default)" "" }}
 # Apply a 0o027 umask so managed targets are group-readable but never world-readable
 # (files become 0640, dirs 0750). chezmoi ignores the group/other permission bits of
 # source files, so a global umask is the only way to keep targets like ~/.vimrc out of
 # other users' reach.
 umask = 0o027
+{{- if $tempDir }}
+# scriptTempDir is separate: chezmoi executes scripts from it, modify_ ones included.
+tempDir = {{ $tempDir | quote }}
+scriptTempDir = {{ $tempDir | quote }}
+{{- end }}
 
 [data.git]
     email = {{ $email | quote }}
@@ -61,3 +67,6 @@ umask = 0o027
 # needs to reach the shell.
 [data.woodpecker]
     server = {{ $woodpeckerServer | quote }}
+
+[data.temp]
+    dir = {{ $tempDir | quote }}

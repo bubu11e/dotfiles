@@ -75,7 +75,8 @@ chezmoi init --apply ssh://git@forgejo.home.mpli.fr/julien/dotfiles.git
 ```
 
 On first run you are prompted for a few per-machine values (git identity, optional
-GPG signing key, optional Docker socket path). They are stored locally in
+GPG signing key, optional Docker socket path, optional temporary directory for
+chezmoi). They are stored locally in
 `~/.config/chezmoi/chezmoi.toml` and are **never** committed here.
 
 ## Secrets

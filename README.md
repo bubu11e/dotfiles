@@ -46,6 +46,7 @@ exists to prevent: `zsh -c ...`, git hooks and IDE subprocesses never read an rc
 | `~/.gnupg/gpg-agent.conf` | `private_dot_gnupg/private_gpg-agent.conf` |
 | `~/.claude/CLAUDE.md` | `dot_claude/CLAUDE.md` (global Claude Code instructions) |
 | `~/.claude/skills/` | `dot_claude/skills/` (vendored Claude Code skills) |
+| `~/.vibe/config.toml` | `private_dot_vibe/private_config.toml.tmpl` (Mistral Vibe config; reuses the vendored Claude Code skills via `skill_paths`) |
 | `~/Projects/sync-repositories.sh` | `Projects/executable_sync-repositories.sh` |
 
 The config references tools (starship, fzf, mise, zsh plugins, etc.) installed by

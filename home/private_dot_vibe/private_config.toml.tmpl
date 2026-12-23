@@ -1,0 +1,10 @@
+# Managed by chezmoi. Edit the source: `chezmoi edit ~/.vibe/config.toml`.
+#
+# Mistral Vibe configuration. skill_paths reuses the Claude Code skills vendored
+# in this repository (home/dot_claude/skills/, deployed to ~/.claude/skills/)
+# without copying them: Vibe searches skill_paths before its own skill folders.
+# The path is rendered from the home directory so it works on every machine.
+
+theme = "auto"
+
+skill_paths = ["{{ .chezmoi.homeDir }}/.claude/skills"]
